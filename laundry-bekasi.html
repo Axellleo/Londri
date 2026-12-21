@@ -1,0 +1,300 @@
+<title>Kilau Laundry Bekasi</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Landing page berbahasa Indonesia untuk usaha laundry kiloan di Bekasi. Menampilkan layanan cuci setrika, harga per kilo, cara kerja antar-jemput, area layanan, dan tanya jawab. Tampilan segar biru toska dengan nota laundry di bagian atas.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: kiri teks + tombol, kanan "nota laundry" bergaya struk; section bergantian putih/biru muda. */
+:root{
+  --bg:#F2F8FA; --surface:#FFFFFF; --fg:#0C2733; --muted:#4A6572; --line:#D3E3E9;
+  --brand:#0B7A86; --brand-ink:#FFFFFF; --pop:#FFC933; --pop-ink:#0C2733; --deep:#0A3544; --deep-fg:#EAF6F8;
+  --display:"Bricolage Grotesque","Trebuchet MS",sans-serif;
+  --body:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0A1A22; --surface:#10262F; --fg:#E6F3F6; --muted:#9DB8C2; --line:#1F3B47;
+  --brand:#3CC3D1; --brand-ink:#06232A; --pop:#FFC933; --pop-ink:#0C2733; --deep:#07131A; --deep-fg:#E6F3F6; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0A1A22; --surface:#10262F; --fg:#E6F3F6; --muted:#9DB8C2; --line:#1F3B47;
+  --brand:#3CC3D1; --brand-ink:#06232A; --pop:#FFC933; --pop-ink:#0C2733; --deep:#07131A; --deep-fg:#E6F3F6; color-scheme:dark}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.6;margin:0}
+h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;letter-spacing:-.02em}
+h3{font-size:1.2rem;font-weight:600}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--pop);outline-offset:3px}
+.wrap{max-width:1120px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.eyebrow{font-size:.8rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--brand);margin-bottom:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid transparent;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-pop{background:var(--pop);color:var(--pop-ink)}
+.btn-line{border-color:var(--fg);color:var(--fg)}
+
+/* header */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bg)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.logo{font-family:var(--display);font-weight:800;font-size:1.3rem;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:30px;height:30px;border-radius:50%;background:var(--brand);position:relative;display:block}
+.logo i::after{content:"";position:absolute;inset:7px 6px 6px 7px;border-radius:50%;border:3px solid var(--pop);border-left-color:transparent}
+.nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-weight:500;color:var(--muted)}
+.nav ul a:hover{color:var(--fg)}
+.nav .btn{padding:10px 18px}
+
+/* hero */
+.hero{padding-block:56px 72px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem);font-weight:800;letter-spacing:-.03em}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--pop) 62%)}
+.hero p.lead{font-size:1.15rem;color:var(--muted);margin-top:20px;max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 24px;margin:32px 0 0;padding:0;list-style:none;color:var(--muted);font-size:.95rem}
+.facts li::before{content:"✓ ";color:var(--brand);font-weight:700}
+
+.nota{background:var(--surface);border:1px solid var(--line);padding:28px 26px 34px;font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:.9rem;position:relative;transform:rotate(1.5deg);box-shadow:0 18px 40px -20px rgba(8,40,55,.35);min-width:0}
+.nota::after{content:"";position:absolute;left:0;right:0;bottom:-9px;height:10px;background:radial-gradient(circle at 8px 0,transparent 7px,var(--surface) 8px) 0 0/16px 10px repeat-x}
+.nota h3{font-family:var(--display);font-size:1.15rem;text-align:center}
+.nota small{display:block;text-align:center;color:var(--muted);margin-bottom:14px}
+.nota hr{border:0;border-top:2px dashed var(--line);margin:12px 0}
+.nota .row{display:flex;justify-content:space-between;gap:12px}
+.nota .total{font-weight:700;font-size:1.05rem}
+.stamp{display:inline-block;margin-top:14px;padding:4px 12px;border:2px solid var(--brand);color:var(--brand);font-weight:700;letter-spacing:.1em;transform:rotate(-4deg)}
+
+/* sections */
+section{padding-block:72px}
+.head{max-width:40em;margin-bottom:40px}
+.head p{color:var(--muted);margin-top:12px}
+.alt{background:var(--surface);border-block:1px solid var(--line)}
+
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.svc{padding:24px;border:1px solid var(--line);background:var(--bg);border-radius:14px;min-width:0}
+.svc svg{width:36px;height:36px;stroke:var(--brand);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}
+.svc p{color:var(--muted);margin-top:8px;font-size:.95rem}
+
+.prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.price{padding:28px;border-radius:14px;border:1px solid var(--line);background:var(--surface);display:flex;flex-direction:column;gap:6px;min-width:0}
+.price .big{font-family:var(--display);font-size:2.4rem;font-weight:800;color:var(--brand);letter-spacing:-.02em}
+.price .big small{font-size:1rem;font-weight:500;color:var(--muted)}
+.price ul{list-style:none;padding:0;margin:12px 0 0;color:var(--muted);font-size:.95rem;display:grid;gap:6px}
+.price ul li::before{content:"– "}
+.price.hot{background:var(--deep);color:var(--deep-fg);border-color:var(--deep)}
+.price.hot .big{color:var(--pop)}
+.price.hot ul,.price.hot .big small{color:#B9D6DD}
+.tag{align-self:flex-start;background:var(--pop);color:var(--pop-ink);font-size:.75rem;font-weight:700;padding:3px 10px;border-radius:999px;letter-spacing:.06em;text-transform:uppercase}
+.note{margin-top:20px;color:var(--muted);font-size:.9rem}
+
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0;counter-reset:s;list-style:none;padding:0;margin:0;border-top:3px solid var(--brand)}
+.steps li{counter-increment:s;padding:24px 20px 8px 0;min-width:0}
+.steps li::before{content:"Langkah " counter(s);font-size:.78rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--brand);display:block;margin-bottom:6px}
+.steps p{color:var(--muted);font-size:.95rem;margin-top:6px}
+
+.areas{display:flex;flex-wrap:wrap;gap:10px}
+.areas span{padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-weight:500}
+
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--brand);font-size:1.4rem;line-height:1}
+details[open] summary::after{content:"−"}
+details p{color:var(--muted);margin-top:10px;max-width:46em}
+.faq{max-width:760px}
+
+.contact{background:var(--deep);color:var(--deep-fg)}
+.contact .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.contact h2{color:var(--deep-fg)}
+.contact p{color:#B9D6DD;margin-top:12px}
+.contact .eyebrow{color:var(--pop)}
+.card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:24px;display:grid;gap:14px;min-width:0}
+.card dt{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:#8FB7C1}
+.card dd{margin:2px 0 0;font-weight:600;overflow-wrap:anywhere}
+.card .btn{justify-self:start}
+footer{padding-block:28px;color:var(--muted);font-size:.88rem;background:var(--bg)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+
+@media (max-width:820px){
+  .hero .wrap,.contact .wrap{grid-template-columns:1fr}
+  .nav ul{display:none}
+  .nota{transform:none}
+  section{padding-block:56px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#atas"><i></i>Kilau Laundry</a>
+    <ul>
+      <li><a href="#layanan">Layanan</a></li>
+      <li><a href="#harga">Harga</a></li>
+      <li><a href="#cara">Cara kerja</a></li>
+      <li><a href="#area">Area</a></li>
+      <li><a href="#faq">Tanya jawab</a></li>
+    </ul>
+    <a class="btn btn-pop" href="#kontak">Pesan jemput</a>
+  </div>
+</header>
+
+<main id="atas">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Laundry kiloan di Bekasi</p>
+        <h1>Cucian beres, <em>wangi</em>, dan diantar ke rumah.</h1>
+        <p class="lead">Cuci, kering, dan setrika rapi untuk keluarga, anak kos, dan karyawan di Bekasi. Kami jemput dari pintu Anda dan kembalikan sesuai janji.</p>
+        <div class="cta">
+          <a class="btn btn-pop" href="#kontak">Jadwalkan jemput gratis</a>
+          <a class="btn btn-line" href="#harga">Lihat harga</a>
+        </div>
+        <ul class="facts">
+          <li>Jemput antar gratis dalam radius 5 km</li>
+          <li>Express 6 jam</li>
+          <li>Garansi cuci ulang</li>
+        </ul>
+      </div>
+
+      <aside class="nota" aria-label="Contoh nota laundry">
+        <h3>KILAU LAUNDRY</h3>
+        <small>Contoh nota · Bekasi</small>
+        <div class="row"><span>Cuci setrika</span><span>5 kg</span></div>
+        <div class="row"><span>@ Rp8.000</span><span>Rp40.000</span></div>
+        <hr>
+        <div class="row"><span>Bedcover king</span><span>1 pcs</span></div>
+        <div class="row"><span>@ Rp35.000</span><span>Rp35.000</span></div>
+        <hr>
+        <div class="row"><span>Antar jemput</span><span>Gratis</span></div>
+        <hr>
+        <div class="row total"><span>TOTAL</span><span>Rp75.000</span></div>
+        <div class="row"><span>Selesai</span><span>Besok, 17.00</span></div>
+        <span class="stamp">LUNAS</span>
+      </aside>
+    </div>
+  </div>
+
+  <section id="layanan" class="alt">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Layanan</p>
+        <h2>Satu tempat untuk semua urusan cucian</h2>
+      </div>
+      <div class="services">
+        <article class="svc">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="13" r="4"/><path d="M8 6.5h.01M11 6.5h.01"/></svg>
+          <h3>Cuci kiloan</h3>
+          <p>Baju harian, seragam, dan seprai dicuci terpisah warna lalu dikeringkan sampai benar-benar kering.</p>
+        </article>
+        <article class="svc">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17h18l-2-6H9a4 4 0 0 1-4-4V6"/><path d="M3 21h14"/></svg>
+          <h3>Cuci setrika</h3>
+          <p>Disetrika dan dilipat rapi, dikemas dalam plastik atau digantung untuk kemeja dan blazer.</p>
+        </article>
+        <article class="svc">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9l8-5 8 5v11H4z"/><path d="M9 20v-6h6v6"/></svg>
+          <h3>Bedcover dan selimut</h3>
+          <p>Bedcover, sprei, gorden, dan selimut tebal dicuci satuan supaya bersih sampai ke serat.</p>
+        </article>
+        <article class="svc">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <h3>Express 6 jam</h3>
+          <p>Butuh pagi ini, dipakai sore nanti. Antar cucian sebelum pukul 11.00 untuk layanan express.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="harga">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Harga</p>
+        <h2>Harga per kilo yang jelas, tanpa biaya tersembunyi</h2>
+        <p>Cucian ditimbang di depan Anda, atau lewat foto timbangan saat jemput.</p>
+      </div>
+      <div class="prices">
+        <article class="price">
+          <h3>Cuci kering</h3>
+          <div class="big">Rp6.000 <small>/ kg</small></div>
+          <ul><li>Selesai 2 hari</li><li>Dilipat dan dikemas</li><li>Minimal 3 kg</li></ul>
+        </article>
+        <article class="price hot">
+          <span class="tag">Paling dipilih</span>
+          <h3>Cuci setrika</h3>
+          <div class="big">Rp8.000 <small>/ kg</small></div>
+          <ul><li>Selesai 2 hari</li><li>Setrika rapi dan wangi</li><li>Minimal 3 kg</li></ul>
+        </article>
+        <article class="price">
+          <h3>Express</h3>
+          <div class="big">Rp14.000 <small>/ kg</small></div>
+          <ul><li>Selesai 6 jam</li><li>Cuci setrika lengkap</li><li>Antar sebelum 11.00</li></ul>
+        </article>
+      </div>
+      <p class="note">Harga di atas adalah contoh. Ganti dengan harga resmi usaha Anda sebelum dipublikasikan.</p>
+    </div>
+  </section>
+
+  <section id="cara" class="alt">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Cara kerja</p>
+        <h2>Empat langkah dari keranjang sampai lemari</h2>
+      </div>
+      <ol class="steps">
+        <li><h3>Hubungi kami</h3><p>Kirim pesan lewat WhatsApp dan pilih jam jemput.</p></li>
+        <li><h3>Kurir menjemput</h3><p>Cucian ditimbang dan dicatat di nota digital.</p></li>
+        <li><h3>Dicuci dan disetrika</h3><p>Dipisah per warna, dicuci dengan deterjen dan pewangi pilihan.</p></li>
+        <li><h3>Diantar kembali</h3><p>Cucian tiba di rumah sesuai waktu di nota. Bayar tunai atau transfer.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="area">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Area layanan</p>
+        <h2>Menjangkau kawasan utama di Bekasi</h2>
+        <p>Di luar daftar ini? Tanyakan lewat WhatsApp, kami cek jadwal kurir.</p>
+      </div>
+      <div class="areas">
+        <span>Bekasi Barat</span><span>Bekasi Timur</span><span>Bekasi Utara</span><span>Bekasi Selatan</span>
+        <span>Summarecon Bekasi</span><span>Harapan Indah</span><span>Galaxy</span><span>Kranji</span>
+        <span>Jatiasih</span><span>Pondok Gede</span><span>Jatiwarna</span><span>Rawalumbu</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="head"><p class="eyebrow">Tanya jawab</p><h2>Pertanyaan yang sering masuk</h2></div>
+      <div class="faq">
+        <details open><summary>Berapa lama cucian selesai?</summary><p>Layanan reguler selesai dalam 2 hari. Layanan express selesai dalam 6 jam jika cucian masuk sebelum pukul 11.00.</p></details>
+        <details><summary>Apakah ada biaya antar jemput?</summary><p>Gratis untuk radius 5 km dari outlet dengan minimal cucian 3 kg. Di luar radius, biaya menyesuaikan jarak.</p></details>
+        <details><summary>Bagaimana kalau pakaian luntur atau rusak?</summary><p>Kami memeriksa dan memisahkan pakaian berisiko saat penimbangan. Jika ada kerusakan akibat proses kami, laporkan dalam 24 jam dan kami tangani.</p></details>
+        <details><summary>Bisa bayar dengan apa?</summary><p>Tunai saat cucian diantar, transfer bank, atau QRIS.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontak" class="contact">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Pesan sekarang</p>
+        <h2>Cucian menumpuk? Kami jemput hari ini.</h2>
+        <p>Kirim pesan dengan alamat dan perkiraan jumlah cucian. Kurir kami datang di jam yang Anda pilih.</p>
+      </div>
+      <dl class="card">
+        <div><dt>WhatsApp</dt><dd>08xx-xxxx-xxxx (ganti dengan nomor Anda)</dd></div>
+        <div><dt>Alamat</dt><dd>Jl. Contoh Raya No. 12, Bekasi, Jawa Barat</dd></div>
+        <div><dt>Jam buka</dt><dd>Setiap hari, 07.00 – 21.00 WIB</dd></div>
+        <a class="btn btn-pop" href="https://wa.me/" target="_blank" rel="noopener">Chat lewat WhatsApp</a>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Kilau Laundry, Bekasi</span>
+    <span>Cuci bersih, antar tepat waktu.</span>
+  </div>
+</footer>
